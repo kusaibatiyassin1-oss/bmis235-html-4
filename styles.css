@@ -68,8 +68,8 @@ footer {
     margin: 20px auto;
     max-width: 900px;
 }
-.blk-banner h2 { font-size: 50px; margin: 0 0 10px 0; }
-.blk-banner p { font-size: 25px; margin: 0 auto 24px auto; }
+.blk-banner h2 { font-size: 44px; margin: 0 0 10px 0; }
+.blk-banner p { font-size: 22px; margin: 0 auto 24px auto; }
 .blk-button {
     display: inline-block;
     background-color:#000000;
