@@ -72,9 +72,8 @@ footer {
 .blk-banner p { font-size: 20px; margin: 0 auto 24px auto; }
 .blk-button {
     display: inline-block;
-    background-color:  #000000;
-    color: #FA7D2A; 
-   git commit -m "style: update background color for banner and button"             /* same brand color */
+    background-color:#000000;
+    color: #FA7D2A;            /* same brand color */
     padding: 12px 24px;
     border-radius: 8px;
     font-weight: bold;
